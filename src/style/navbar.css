@@ -1,0 +1,54 @@
+.mainNav {
+  display: grid;
+  grid-template-columns: 3fr 1fr;
+  align-items: center;
+  margin: 0 10px 10px;
+  padding: 10px;
+  color: rgb(177, 8, 244);
+  padding: 10px;
+  position: sticky;
+  top: 0px;
+  z-index: 1000;
+  background-color: rgb(189, 176, 187);
+  
+
+}
+.mainNav h1:hover{
+text-shadow: 1px 1px 2px rgba(155, 95, 215, 0.945);
+cursor: pointer;
+}
+.mainNav a:hover{
+text-shadow: 1px 1px 2px rgba(155, 95, 215, 0.945);
+cursor: pointer;
+}
+
+.navsub {
+  display: flex;
+  gap: 30px;
+  justify-content: flex-end;
+  color: rgb(36, 36, 115);
+ 
+}
+.navsub a{
+    text-decoration: none;
+}
+
+.menubar {
+  display: none;
+  cursor: pointer;
+  size: 20px;
+}
+
+@media (max-width: 700px) {
+  .mainNav {
+    grid-template-columns: 1fr auto;
+  }
+
+  .navsub {
+    display: none;
+  }
+
+  .menubar {
+    display: block;
+  }
+}
